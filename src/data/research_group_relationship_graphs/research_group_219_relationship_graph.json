@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-12T16:57:48.805559+00:00",
+        "generated_at": "2026-12-19T07:43:43.117169+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -14,8 +14,8 @@
                 "name": "Irrifes",
                 "short_name": "Irrifes",
                 "member_count": 63,
-                "expanded_node_count": 330,
-                "advisorship_neighbor_count": 267
+                "expanded_node_count": 331,
+                "advisorship_neighbor_count": 268
             }
         },
         "weight_definition": "Each edge weight equals the total number of relationship evidences between two people. Every shared initiative, shared research group, and advisorship adds 1 to the edge weight.",
@@ -26,23 +26,23 @@
         }
     },
     "graph_stats": {
-        "nodes": 330,
-        "edges": 2465,
+        "nodes": 331,
+        "edges": 2466,
         "isolated_nodes": 0,
         "connected_components": 1,
-        "largest_component_size": 330,
+        "largest_component_size": 331,
         "relation_event_totals": {
-            "initiative": 793,
+            "initiative": 794,
             "research_group": 2247,
-            "advisorship": 357
+            "advisorship": 358
         },
         "edge_relation_presence": {
-            "initiative": 466,
+            "initiative": 467,
             "research_group": 2093,
-            "advisorship": 279
+            "advisorship": 280
         },
         "classification_distribution": {
-            "student": 294,
+            "student": 295,
             "researcher": 36
         },
         "top_people_by_weighted_degree": [
@@ -57,8 +57,8 @@
                 "id": 83,
                 "name": "Ednaldo Miranda De Oliveira",
                 "classification": "researcher",
-                "weighted_degree": 379,
-                "degree": 155
+                "weighted_degree": 381,
+                "degree": 156
             },
             {
                 "id": 2811,
@@ -265,8 +265,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Santa Teresa",
-                "degree": 155,
-                "weighted_degree": 379,
+                "degree": 156,
+                "weighted_degree": 381,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 83
@@ -2677,6 +2677,19 @@
                 "id": 13558
             },
             {
+                "name": "Fabio Luiz Bigati",
+                "classification": "student",
+                "classification_confidence": "high",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 1,
+                "weighted_degree": 2,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 13559
+            },
+            {
                 "name": "Melanye Cristinne Negrali Teixeira",
                 "classification": "student",
                 "classification_confidence": "high",
@@ -3054,19 +3067,6 @@
                 "id": 17712
             },
             {
-                "name": "Raliston FelipeBecali",
-                "classification": "student",
-                "classification_confidence": "high",
-                "was_student": true,
-                "was_staff": false,
-                "campus_name": null,
-                "degree": 1,
-                "weighted_degree": 2,
-                "is_group_member": false,
-                "is_advisorship_neighbor": true,
-                "id": 17713
-            },
-            {
                 "name": "Elisa Rodrigues Barros",
                 "classification": "student",
                 "classification_confidence": "high",
@@ -3091,6 +3091,19 @@
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 17706
+            },
+            {
+                "name": "Raliston FelipeBecali",
+                "classification": "student",
+                "classification_confidence": "high",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 1,
+                "weighted_degree": 2,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 17713
             },
             {
                 "name": "Beatriz Alves Silva",
@@ -5728,6 +5741,18 @@
                 ],
                 "source": 83,
                 "target": 4290
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 83,
+                "target": 13559
             },
             {
                 "weight": 2,
@@ -11786,18 +11811,6 @@
                 "target": 17697
             },
             {
-                "weight": 8,
-                "initiative_count": 4,
-                "research_group_count": 0,
-                "advisorship_count": 4,
-                "relation_types": [
-                    "initiative",
-                    "advisorship"
-                ],
-                "source": 458,
-                "target": 17698
-            },
-            {
                 "weight": 2,
                 "initiative_count": 1,
                 "research_group_count": 0,
@@ -11905,6 +11918,18 @@
                 ],
                 "source": 458,
                 "target": 17702
+            },
+            {
+                "weight": 8,
+                "initiative_count": 4,
+                "research_group_count": 0,
+                "advisorship_count": 4,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 458,
+                "target": 17698
             },
             {
                 "weight": 4,

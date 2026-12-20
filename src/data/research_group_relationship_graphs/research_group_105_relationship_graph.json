@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-12T16:57:43.757134+00:00",
+        "generated_at": "2026-12-19T07:43:34.983483+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -27,19 +27,19 @@
     },
     "graph_stats": {
         "nodes": 109,
-        "edges": 423,
+        "edges": 425,
         "isolated_nodes": 0,
         "connected_components": 1,
         "largest_component_size": 109,
         "relation_event_totals": {
-            "initiative": 435,
+            "initiative": 440,
             "research_group": 259,
-            "advisorship": 136
+            "advisorship": 138
         },
         "edge_relation_presence": {
-            "initiative": 263,
+            "initiative": 265,
             "research_group": 247,
-            "advisorship": 115
+            "advisorship": 117
         },
         "classification_distribution": {
             "researcher": 15,
@@ -152,6 +152,13 @@
                 "degree": 23
             },
             {
+                "id": 387,
+                "name": "Karin Satie Komati",
+                "classification": "researcher",
+                "weighted_degree": 32,
+                "degree": 11
+            },
+            {
                 "id": 581,
                 "name": "Ícaro Lessa Secchin",
                 "classification": "student",
@@ -178,13 +185,6 @@
                 "classification": "student",
                 "weighted_degree": 29,
                 "degree": 19
-            },
-            {
-                "id": 588,
-                "name": "Pedro Daniel Trigueiro Bilé",
-                "classification": "student",
-                "weighted_degree": 28,
-                "degree": 18
             }
         ]
     },
@@ -720,8 +720,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": null,
-                "degree": 3,
-                "weighted_degree": 5,
+                "degree": 4,
+                "weighted_degree": 9,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 740
@@ -733,8 +733,8 @@
                 "was_student": true,
                 "was_staff": false,
                 "campus_name": null,
-                "degree": 3,
-                "weighted_degree": 5,
+                "degree": 4,
+                "weighted_degree": 9,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 741
@@ -1266,8 +1266,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Serra",
-                "degree": 9,
-                "weighted_degree": 26,
+                "degree": 11,
+                "weighted_degree": 32,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 387
@@ -5587,8 +5587,20 @@
                 "target": 733
             },
             {
-                "weight": 1,
-                "initiative_count": 1,
+                "weight": 3,
+                "initiative_count": 2,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 740,
+                "target": 387
+            },
+            {
+                "weight": 2,
+                "initiative_count": 2,
                 "research_group_count": 0,
                 "advisorship_count": 0,
                 "relation_types": [
@@ -5596,6 +5608,18 @@
                 ],
                 "source": 740,
                 "target": 741
+            },
+            {
+                "weight": 3,
+                "initiative_count": 2,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 741,
+                "target": 387
             },
             {
                 "weight": 3,

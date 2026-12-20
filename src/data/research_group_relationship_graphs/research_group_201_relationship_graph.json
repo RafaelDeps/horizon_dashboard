@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-12T16:57:48.030892+00:00",
+        "generated_at": "2026-12-19T07:43:41.833354+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -14,8 +14,8 @@
                 "name": "Grupo de Pesquisas em Precisão e Sustentabilidade na Agricultura",
                 "short_name": null,
                 "member_count": 15,
-                "expanded_node_count": 125,
-                "advisorship_neighbor_count": 110
+                "expanded_node_count": 126,
+                "advisorship_neighbor_count": 111
             }
         },
         "weight_definition": "Each edge weight equals the total number of relationship evidences between two people. Every shared initiative, shared research group, and advisorship adds 1 to the edge weight.",
@@ -26,23 +26,23 @@
         }
     },
     "graph_stats": {
-        "nodes": 125,
-        "edges": 257,
+        "nodes": 126,
+        "edges": 258,
         "isolated_nodes": 0,
         "connected_components": 1,
-        "largest_component_size": 125,
+        "largest_component_size": 126,
         "relation_event_totals": {
-            "initiative": 255,
+            "initiative": 256,
             "research_group": 135,
-            "advisorship": 144
+            "advisorship": 145
         },
         "edge_relation_presence": {
-            "initiative": 153,
+            "initiative": 154,
             "research_group": 127,
-            "advisorship": 116
+            "advisorship": 117
         },
         "classification_distribution": {
-            "student": 111,
+            "student": 112,
             "researcher": 14
         },
         "top_people_by_weighted_degree": [
@@ -50,8 +50,8 @@
                 "id": 83,
                 "name": "Ednaldo Miranda De Oliveira",
                 "classification": "researcher",
-                "weighted_degree": 312,
-                "degree": 101
+                "weighted_degree": 314,
+                "degree": 102
             },
             {
                 "id": 413,
@@ -226,8 +226,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "Santa Teresa",
-                "degree": 101,
-                "weighted_degree": 312,
+                "degree": 102,
+                "weighted_degree": 314,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 83
@@ -1310,6 +1310,19 @@
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 13558
+            },
+            {
+                "name": "Fabio Luiz Bigati",
+                "classification": "student",
+                "classification_confidence": "high",
+                "was_student": true,
+                "was_staff": false,
+                "campus_name": null,
+                "degree": 1,
+                "weighted_degree": 2,
+                "is_group_member": false,
+                "is_advisorship_neighbor": true,
+                "id": 13559
             },
             {
                 "name": "Melanye Cristinne Negrali Teixeira",
@@ -3071,6 +3084,18 @@
                 ],
                 "source": 83,
                 "target": 4290
+            },
+            {
+                "weight": 2,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 1,
+                "relation_types": [
+                    "initiative",
+                    "advisorship"
+                ],
+                "source": 83,
+                "target": 13559
             },
             {
                 "weight": 2,
