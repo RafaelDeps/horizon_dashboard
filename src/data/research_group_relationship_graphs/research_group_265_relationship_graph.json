@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-19T07:43:46.587442+00:00",
+        "generated_at": "2026-12-26T08:25:30.011303+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -32,12 +32,12 @@
         "connected_components": 1,
         "largest_component_size": 209,
         "relation_event_totals": {
-            "initiative": 672,
+            "initiative": 674,
             "research_group": 1631,
             "advisorship": 237
         },
         "edge_relation_presence": {
-            "initiative": 445,
+            "initiative": 446,
             "research_group": 1563,
             "advisorship": 206
         },
@@ -169,7 +169,7 @@
                 "id": 442,
                 "name": "Thomaz Rodrigues Botelho",
                 "classification": "researcher",
-                "weighted_degree": 75,
+                "weighted_degree": 76,
                 "degree": 31
             },
             {
@@ -1540,7 +1540,7 @@
                 "was_staff": true,
                 "campus_name": "São Mateus",
                 "degree": 10,
-                "weighted_degree": 16,
+                "weighted_degree": 17,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 263
@@ -1826,7 +1826,7 @@
                 "was_staff": true,
                 "campus_name": "São Mateus",
                 "degree": 25,
-                "weighted_degree": 43,
+                "weighted_degree": 45,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 3369
@@ -2684,7 +2684,7 @@
                 "was_staff": true,
                 "campus_name": "São Mateus",
                 "degree": 31,
-                "weighted_degree": 75,
+                "weighted_degree": 76,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 442
@@ -21385,6 +21385,18 @@
                 "target": 282
             },
             {
+                "weight": 3,
+                "initiative_count": 1,
+                "research_group_count": 2,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative",
+                    "research_group"
+                ],
+                "source": 263,
+                "target": 3369
+            },
+            {
                 "weight": 4,
                 "initiative_count": 2,
                 "research_group_count": 1,
@@ -21396,17 +21408,6 @@
                 ],
                 "source": 263,
                 "target": 4543
-            },
-            {
-                "weight": 2,
-                "initiative_count": 0,
-                "research_group_count": 2,
-                "advisorship_count": 0,
-                "relation_types": [
-                    "research_group"
-                ],
-                "source": 263,
-                "target": 3369
             },
             {
                 "weight": 1,
@@ -22029,8 +22030,8 @@
                 "target": 6121
             },
             {
-                "weight": 3,
-                "initiative_count": 1,
+                "weight": 4,
+                "initiative_count": 2,
                 "research_group_count": 2,
                 "advisorship_count": 0,
                 "relation_types": [

@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-19T07:43:45.194141+00:00",
+        "generated_at": "2026-12-26T08:25:28.438370+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -27,17 +27,17 @@
     },
     "graph_stats": {
         "nodes": 44,
-        "edges": 153,
+        "edges": 154,
         "isolated_nodes": 0,
         "connected_components": 1,
         "largest_component_size": 44,
         "relation_event_totals": {
-            "initiative": 128,
+            "initiative": 129,
             "research_group": 123,
             "advisorship": 46
         },
         "edge_relation_presence": {
-            "initiative": 57,
+            "initiative": 58,
             "research_group": 118,
             "advisorship": 37
         },
@@ -99,8 +99,8 @@
                 "id": 442,
                 "name": "Thomaz Rodrigues Botelho",
                 "classification": "researcher",
-                "weighted_degree": 20,
-                "degree": 5
+                "weighted_degree": 21,
+                "degree": 6
             },
             {
                 "id": 4518,
@@ -159,18 +159,18 @@
                 "degree": 12
             },
             {
+                "id": 5357,
+                "name": "Huarley Pratte Lemke",
+                "classification": "researcher",
+                "weighted_degree": 12,
+                "degree": 12
+            },
+            {
                 "id": 5363,
                 "name": "Pedro Henrique Vidal Aguiar",
                 "classification": "student",
                 "weighted_degree": 12,
                 "degree": 12
-            },
-            {
-                "id": 5357,
-                "name": "Huarley Pratte Lemke",
-                "classification": "researcher",
-                "weighted_degree": 11,
-                "degree": 11
             },
             {
                 "id": 5358,
@@ -512,8 +512,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "São Mateus",
-                "degree": 5,
-                "weighted_degree": 20,
+                "degree": 6,
+                "weighted_degree": 21,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 442
@@ -668,8 +668,8 @@
                 "was_student": false,
                 "was_staff": true,
                 "campus_name": "São Mateus",
-                "degree": 11,
-                "weighted_degree": 11,
+                "degree": 12,
+                "weighted_degree": 12,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 5357
@@ -1844,6 +1844,17 @@
                 ],
                 "source": 442,
                 "target": 6101
+            },
+            {
+                "weight": 1,
+                "initiative_count": 1,
+                "research_group_count": 0,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "initiative"
+                ],
+                "source": 442,
+                "target": 5357
             },
             {
                 "weight": 3,

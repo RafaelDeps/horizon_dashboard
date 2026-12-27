@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generated_at": "2026-12-19T07:43:52.480587+00:00",
+        "generated_at": "2026-12-26T08:25:36.698279+00:00",
         "sources": {
             "researchers": "/home/runner/work/horizon_etl/horizon_etl/data/exports/researchers_canonical.json",
             "initiatives": "/home/runner/work/horizon_etl/horizon_etl/data/exports/initiatives_canonical.json",
@@ -27,18 +27,18 @@
     },
     "graph_stats": {
         "nodes": 727,
-        "edges": 13053,
+        "edges": 13054,
         "isolated_nodes": 0,
         "connected_components": 1,
         "largest_component_size": 727,
         "relation_event_totals": {
             "initiative": 1674,
-            "research_group": 12406,
+            "research_group": 12411,
             "advisorship": 769
         },
         "edge_relation_presence": {
             "initiative": 1030,
-            "research_group": 12295,
+            "research_group": 12296,
             "advisorship": 627
         },
         "classification_distribution": {
@@ -64,8 +64,8 @@
                 "id": 124,
                 "name": "Daniel Cruz Cavalieri",
                 "classification": "researcher",
-                "weighted_degree": 451,
-                "degree": 249
+                "weighted_degree": 454,
+                "degree": 250
             },
             {
                 "id": 663,
@@ -668,8 +668,8 @@
                 "was_student": true,
                 "was_staff": true,
                 "campus_name": "Serra",
-                "degree": 249,
-                "weighted_degree": 451,
+                "degree": 250,
+                "weighted_degree": 454,
                 "is_group_member": true,
                 "is_advisorship_neighbor": false,
                 "id": 124
@@ -1384,7 +1384,7 @@
                 "was_staff": true,
                 "campus_name": "Serra",
                 "degree": 22,
-                "weighted_degree": 28,
+                "weighted_degree": 30,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 517
@@ -2203,7 +2203,7 @@
                 "was_staff": true,
                 "campus_name": "Serra",
                 "degree": 42,
-                "weighted_degree": 100,
+                "weighted_degree": 103,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 664
@@ -2475,8 +2475,8 @@
                 "was_student": true,
                 "was_staff": true,
                 "campus_name": "Serra",
-                "degree": 8,
-                "weighted_degree": 10,
+                "degree": 9,
+                "weighted_degree": 12,
                 "is_group_member": false,
                 "is_advisorship_neighbor": true,
                 "id": 2752
@@ -19373,9 +19373,9 @@
                 "target": 9498
             },
             {
-                "weight": 18,
+                "weight": 19,
                 "initiative_count": 17,
-                "research_group_count": 1,
+                "research_group_count": 2,
                 "advisorship_count": 0,
                 "relation_types": [
                     "initiative",
@@ -19599,9 +19599,9 @@
                 "target": 2744
             },
             {
-                "weight": 2,
+                "weight": 3,
                 "initiative_count": 1,
-                "research_group_count": 1,
+                "research_group_count": 2,
                 "advisorship_count": 0,
                 "relation_types": [
                     "initiative",
@@ -20485,6 +20485,17 @@
                 ],
                 "source": 124,
                 "target": 2740
+            },
+            {
+                "weight": 1,
+                "initiative_count": 0,
+                "research_group_count": 1,
+                "advisorship_count": 0,
+                "relation_types": [
+                    "research_group"
+                ],
+                "source": 124,
+                "target": 2752
             },
             {
                 "weight": 1,
@@ -42543,9 +42554,9 @@
                 "target": 663
             },
             {
-                "weight": 1,
+                "weight": 2,
                 "initiative_count": 0,
-                "research_group_count": 1,
+                "research_group_count": 2,
                 "advisorship_count": 0,
                 "relation_types": [
                     "research_group"
@@ -62971,9 +62982,9 @@
                 "target": 2750
             },
             {
-                "weight": 1,
+                "weight": 2,
                 "initiative_count": 0,
-                "research_group_count": 1,
+                "research_group_count": 2,
                 "advisorship_count": 0,
                 "relation_types": [
                     "research_group"
